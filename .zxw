@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-VERSION=1.0.0
+VERSION=1.0.1
 FILES=$(find .zxw-env -name "*.sh")
-echo ROOT: $(pwd)
+echo ".zxw: $VERSION | ROOT: $(pwd)"
 for FILE in $FILES; do
     source $FILE $(pwd)
 done
